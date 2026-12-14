@@ -1,0 +1,12 @@
+[
+  "tests/test_app.py::test_app_loads_and_runs_review_and_benchmark",
+  "tests/test_reviewer.py::test_extract_json_payload_rejects_garbage",
+  "tests/test_reviewer.py::test_extract_json_payload_repairs_fences_and_trailing_commas",
+  "tests/test_reviewer.py::test_historical_benchmark_achieves_high_precision_and_recall",
+  "tests/test_reviewer.py::test_parse_empty_diff_raises",
+  "tests/test_reviewer.py::test_parse_unified_diff_and_line_anchors",
+  "tests/test_reviewer.py::test_resolve_target_dir",
+  "tests/test_reviewer.py::test_reviewer_fallback_only_mode",
+  "tests/test_reviewer.py::test_reviewer_falls_back_when_llm_unavailable",
+  "tests/test_reviewer.py::test_reviewer_retries_and_recovers_with_line_snapping"
+]
